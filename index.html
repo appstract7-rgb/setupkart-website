@@ -3,18 +3,36 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kart Setup Software als App für Rotax, IAME &amp; TM · SetupKart Pro</title>
+    <title>Kart Setup Software &amp; Reifendruck-Rechner · SetupKart Pro</title>
+    <meta name="description" content="Kart-Setup-App mit Reifendruck-Rechner: lernt aus deinen Turns und rechnet den Kaltdruck pro Rad. Chassis, Motor, Vergaser für Rotax, IAME, TM. Ohne Konto.">
+    <link rel="canonical" href="https://setupkart.ch/">
+    <link rel="alternate" hreflang="de" href="https://setupkart.ch/">
+    <link rel="alternate" hreflang="en" href="https://setupkart.ch/en.html">
+    <link rel="alternate" hreflang="fr" href="https://setupkart.ch/fr.html">
+    <link rel="alternate" hreflang="it" href="https://setupkart.ch/it.html">
+    <link rel="alternate" hreflang="es" href="https://setupkart.ch/es.html">
+    <link rel="alternate" hreflang="nl" href="https://setupkart.ch/nl.html">
+    <link rel="alternate" hreflang="x-default" href="https://setupkart.ch/en.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="SetupKart Pro">
+    <meta property="og:title" content="Kart Setup Software &amp; Reifendruck-Rechner · SetupKart Pro">
+    <meta property="og:description" content="Kart-Setup-App mit Reifendruck-Rechner: lernt aus deinen Turns und rechnet den Kaltdruck pro Rad. Chassis, Motor, Vergaser für Rotax, IAME, TM. Ohne Konto.">
+    <meta property="og:url" content="https://setupkart.ch/">
+    <meta property="og:image" content="https://setupkart.ch/videos/update220_de.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "SetupKart Pro", "operatingSystem": "iOS, Android", "applicationCategory": "SportsApplication", "url": "https://setupkart.ch/", "inLanguage": "de", "description": "Kart-Setup-App mit Reifendruck-Rechner: lernt aus deinen Turns und rechnet den Kaltdruck pro Rad. Chassis, Motor, Vergaser für Rotax, IAME, TM. Ohne Konto.", "softwareVersion": "2.2.0", "offers": {"@type": "Offer", "price": "19.90", "priceCurrency": "CHF"}, "sameAs": ["https://apps.apple.com/app/id6761076873", "https://play.google.com/store/apps/details?id=com.kartsetup.pro"]}</script>
     <meta name="google-site-verification" content="QMnxvwdwQF9185BdcjcixT-LjUzBhshWIW5i6Z3Lq0k" />
-    <meta name="description" content="Kart-Setup-Software als App: Reifendruck, Chassis, Motor, Vergaser und Übersetzung pro Stint. Für Rotax, IAME, Vortex und TM. Ohne Konto, ohne Cloud.">
     <link rel="icon" type="image/png" href="app-icon.png">
     <script>
       (function() {
         var lang = (navigator.language || navigator.userLanguage || 'de').toLowerCase().substring(0, 2);
         var map = { en: 'en.html', fr: 'fr.html', it: 'it.html', es: 'es.html', nl: 'nl.html' };
-        if (map[lang]) window.location.replace(map[lang]);
+        var bot = /bot|crawl|spider|slurp|lighthouse|preview/i.test(navigator.userAgent);
+        var intern = document.referrer.indexOf(location.hostname) !== -1;
+        if (map[lang] && !bot && !intern) window.location.replace(map[lang]);
       })();
     </script>
-    <link rel="stylesheet" href="style.css?v=3">
+    <link rel="stylesheet" href="style.css?v=5">
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-S8B4YJMVKM"></script>
     <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-S8B4YJMVKM');</script>
 </head>
@@ -91,6 +109,59 @@
 </section>
 
 <!-- ═══════════════════════════════════════ -->
+<!-- WAS IST NEU -->
+<!-- ═══════════════════════════════════════ -->
+<section class="whats-new" id="neu">
+    <div class="container">
+        <h2 class="section-title">Neu in Version 2.2.0</h2>
+        <p class="section-subtitle">Der neue Reifendruck-Rechner in 30 Sekunden</p>
+
+        <div class="whats-new-layout">
+            <div class="whats-new-video">
+                <video src="videos/update220_de.mp4" poster="videos/update220_de.jpg" controls muted loop playsinline preload="metadata" width="720" height="1280" aria-label="Video: SetupKart Pro 2.2.0 – Reifendruck-Rechner"></video>
+            </div>
+            <div class="whats-new-list">
+                <div class="whats-new-item">
+                    <div class="whats-new-icon">&#127777;</div>
+                    <div>
+                        <h4>Reifendruck-Rechner</h4>
+                        <p>Lernt aus jedem Turn und passt sich deinem Fahrstil an. Er sagt den Warmdruck voraus und rechnet aus, mit wie viel Kaltdruck du anfängst.</p>
+                    </div>
+                </div>
+                <div class="whats-new-item">
+                    <div class="whats-new-icon">&#128260;</div>
+                    <div>
+                        <h4>Reifen neu oder gebraucht</h4>
+                        <p>Die App zählt Turns und Runden selbst, der Rechner berücksichtigt das Reifenalter.</p>
+                    </div>
+                </div>
+                <div class="whats-new-item">
+                    <div class="whats-new-icon">&#128197;</div>
+                    <div>
+                        <h4>Tages-Seite</h4>
+                        <p>Turn antippen, Setup sehen. Ein oranger Punkt zeigt jede Änderung zum Turn davor.</p>
+                    </div>
+                </div>
+                <div class="whats-new-item">
+                    <div class="whats-new-icon">&#128190;</div>
+                    <div>
+                        <h4>Startseite speichert automatisch</h4>
+                        <p>Nie mehr vergessen zu speichern.</p>
+                    </div>
+                </div>
+                <div class="whats-new-item">
+                    <div class="whats-new-icon">&#128274;</div>
+                    <div>
+                        <h4>Alles bleibt auf deinem Handy</h4>
+                        <p>Kein Konto, keine Cloud.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════════════════════════════════════ -->
 <!-- FEATURES -->
 <!-- ═══════════════════════════════════════ -->
 <section id="features" class="features">
@@ -99,6 +170,12 @@
         <p class="section-subtitle">Ein komplettes Setup-Tool - entwickelt von Kartfahrern, für Kartfahrer</p>
 
         <div class="feature-grid">
+            <div class="feature-card">
+                <span class="new-badge">NEU</span>
+                <div class="feature-icon">&#127777;</div>
+                <h3>Reifendruck-Rechner</h3>
+                <p>Lernt aus deinen Turns, sagt den Warmdruck voraus und rechnet den Kaltdruck pro Rad für dein Ziel.</p>
+            </div>
             <div class="feature-card">
                 <div class="feature-icon">&#9881;</div>
                 <h3>Reifen & Chassis</h3>
@@ -130,13 +207,11 @@
                 <p>Notizen per Sprache diktieren - perfekt wenn die Hände vom Schrauben schmutzig sind.</p>
             </div>
             <div class="feature-card">
-                <span class="new-badge">NEU</span>
                 <div class="feature-icon">&#128296;</div>
                 <h3>Motorstunden</h3>
                 <p>Motorstunden erfassen, Serviceintervalle verwalten und mehrere Motoren mit Plombennummer unterscheiden.</p>
             </div>
             <div class="feature-card">
-                <span class="new-badge">NEU</span>
                 <div class="feature-icon">&#129302;</div>
                 <h3>Smart Setup</h3>
                 <p>App schlägt automatisch das beste Setup für Strecke und aktuelle Wetterbedingungen vor - basierend auf deinen schnellsten Rundenzeiten.</p>
@@ -145,60 +220,6 @@
     </div>
 </section>
 
-<!-- ═══════════════════════════════════════ -->
-<!-- WAS IST NEU -->
-<!-- ═══════════════════════════════════════ -->
-<section class="whats-new">
-    <div class="container">
-        <h2 class="section-title">Neu in Version 2.1.9</h2>
-        <p class="section-subtitle">Die neuesten Verbesserungen auf einen Blick</p>
-
-        <div class="whats-new-grid">
-            <div class="whats-new-item">
-                <div class="whats-new-icon">&#128176;</div>
-                <div>
-                    <h4>Einmalkauf statt Abo</h4>
-                    <p>CHF 19.90 einmalig &ndash; lebenslange Freischaltung aller Funktionen, kein Abo mehr.</p>
-                </div>
-            </div>
-            <div class="whats-new-item">
-                <div class="whats-new-icon">&#127777;</div>
-                <div>
-                    <h4>EGT Min/Max</h4>
-                    <p>Minimal- und Maximalwerte der Abgastemperatur erfassen und auswerten.</p>
-                </div>
-            </div>
-            <div class="whats-new-item">
-                <div class="whats-new-icon">&#9889;</div>
-                <div>
-                    <h4>Schnellmen&uuml;</h4>
-                    <p>Die wichtigsten Aktionen jetzt mit einem Tipp erreichbar.</p>
-                </div>
-            </div>
-            <div class="whats-new-item">
-                <div class="whats-new-icon">&#128225;</div>
-                <div>
-                    <h4>GPS-Streckenerkennung &amp; Wetter</h4>
-                    <p>Strecke und aktuelle Wetterbedingungen automatisch erkennen lassen.</p>
-                </div>
-            </div>
-            <div class="whats-new-item">
-                <div class="whats-new-icon">&#128296;</div>
-                <div>
-                    <h4>Motorstunden-Z&auml;hler</h4>
-                    <p>Mehrere Motoren mit eigenen Serviceintervallen verwalten. Plomben- und Motornummer zur eindeutigen Identifikation.</p>
-                </div>
-            </div>
-            <div class="whats-new-item">
-                <div class="whats-new-icon">&#129302;</div>
-                <div>
-                    <h4>Smart Setup</h4>
-                    <p>Die App sucht automatisch das beste gespeicherte Setup f&uuml;r die eingegebene Strecke und das aktuelle Wetter - basierend auf deinen schnellsten Zeiten.</p>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
 
 <!-- ═══════════════════════════════════════ -->
 <!-- PRIVACY INFO -->
@@ -274,6 +295,52 @@
         </div>
     </div>
 </section>
+
+<!-- ═══════════════════════════════════════ -->
+<!-- ERKLÄRVIDEOS: Video fertig? In der Karte <img> + beide <span> ersetzen durch
+     <video src="videos/erklaer/THEMA_SPRACHE.mp4" poster="(gleiches Bild)" controls playsinline preload="none"></video> -->
+<!-- ═══════════════════════════════════════ -->
+<section class="erklaer" id="videos">
+    <div class="container">
+        <h2 class="section-title">Erklärvideos</h2>
+        <p class="section-subtitle">So holst du alles aus der App heraus – Schritt für Schritt.</p>
+        <div class="erklaer-grid">
+            <figure class="erklaer-karte" data-thema="strecke">
+                <div class="erklaer-medium">
+                    <img src="screenshots/de/hero.jpg" alt="" loading="lazy" width="540" height="960">
+                    <span class="erklaer-bald">Video folgt bald</span>
+                    <span class="erklaer-nr">1</span>
+                </div>
+                <figcaption><h3>Strecke wählen</h3><p>Alles beginnt mit der Strecke: per GPS erkennen oder aus der Liste wählen.</p></figcaption>
+            </figure>
+            <figure class="erklaer-karte" data-thema="setup">
+                <div class="erklaer-medium">
+                    <img src="screenshots/de/chassis.jpg" alt="" loading="lazy" width="540" height="960">
+                    <span class="erklaer-bald">Video folgt bald</span>
+                    <span class="erklaer-nr">2</span>
+                </div>
+                <figcaption><h3>Setup &amp; Drücke eintragen</h3><p>Reifendruck kalt und warm, Chassis und Motor – pro Turn.</p></figcaption>
+            </figure>
+            <figure class="erklaer-karte" data-thema="rechner">
+                <div class="erklaer-medium">
+                    <img src="videos/erklaer/rechner_de.jpg" alt="" loading="lazy" width="540" height="960">
+                    <span class="erklaer-bald">Video folgt bald</span>
+                    <span class="erklaer-nr">3</span>
+                </div>
+                <figcaption><h3>Reifendruck-Rechner</h3><p>So rechnet die App deinen Kaltdruck pro Rad.</p></figcaption>
+            </figure>
+            <figure class="erklaer-karte" data-thema="tag">
+                <div class="erklaer-medium">
+                    <img src="videos/erklaer/tag_de.jpg" alt="" loading="lazy" width="540" height="960">
+                    <span class="erklaer-bald">Video folgt bald</span>
+                    <span class="erklaer-nr">4</span>
+                </div>
+                <figcaption><h3>Turns &amp; Tages-Seite</h3><p>Alle Turns eines Tages auf einen Blick, mit jeder Änderung.</p></figcaption>
+            </figure>
+        </div>
+    </div>
+</section>
+
 
 <!-- ═══════════════════════════════════════ -->
 <!-- MOTOREN -->
@@ -542,5 +609,10 @@
     </div>
 </footer>
 
+<script>
+(function(){var v=document.querySelector('.whats-new-video video');if(!v||!('IntersectionObserver' in window))return;
+if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){var p=v.play();if(p&&p.catch)p.catch(function(){});}else v.pause();});},{threshold:0.5}).observe(v);})();
+</script>
 </body>
 </html>
